@@ -10,7 +10,7 @@ Requires a battery every time you use this machine!
 
 Weapon Assembler -
 
-This machine will allow you to create guns! Recipes on the recipe page!
+This machine will allow you to create guns! [Recipes](https://github.com/Ubalube/SurvivalEvolution/wiki/Machine-Recipes) on the recipe page!
 Requires a battery every time you use this machine!
 
 Solar Extractor -
