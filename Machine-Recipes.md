@@ -9,7 +9,7 @@ The Harrowed Wrath - x20 Carbon Fiber, x1 Heavy Battery, x1 Redstone Micro Chip,
 ***
 Experience Infuser -
 
-Mega Battery - x1 Battery, XP LEVEL (10)
+Heavy Battery - x1 Battery, XP LEVEL (10)
 
 Harrowed Drive - x1 Flashdrive, XP LEVEL (10)
 
