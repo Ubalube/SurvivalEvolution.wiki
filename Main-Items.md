@@ -1,5 +1,7 @@
 Redstone Compressor
 This is a redstone item that compresses other items to harvest its energy or other forms of the material.
+If you right click while holding this tool on grass or stone, it will have a chance to give you one of the 4 ores:
+Diamond, Emerald, Iron, And Coal ore.
 
 ***
 Vials
