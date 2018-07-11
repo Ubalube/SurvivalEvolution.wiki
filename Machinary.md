@@ -48,3 +48,10 @@ Matter Duplicator -
 The name says it all! It will take whatever item you are holding, and duplicate the item 3 times. 
 (Example: if you are holding 1 diamond and you use the machine, you will now have 4 diamonds)
 Requires 1 Heavy Battery everytime it is used!
+
+***
+Painting Table -
+
+This machine allows you to spraypaint your guns such as the PR-2, the PR-4, and the Railgun.
+This machine requires one of these guns to be held in your hand, and 1 spraypaint of choice in your 
+inventory.
