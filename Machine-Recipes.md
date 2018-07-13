@@ -1,7 +1,9 @@
 Weapon Assembler -
 PR2 - x20 Carbon Fiber, x1 Battery, x1 Redstone Micro Chip, x1 Flash Drive, x20 Reinforced Iron
 
-PR2U - x1 PR2, x20 Carbon Fiber, x1 Redstone Micro Chip
+PR-4 - x1 PR2, x20 Carbon Fiber, x1 Redstone Micro Chip
+
+PR-S - x1 PR-4, x20 Carbon Fiber, x1 Redstone Micro Chip
 
 Railgun - x20 Carbon Fiber, x1 Mega Battery, x1 Redstone Micro Chip, x20 Reinforced Iron, x1 Flash Drive, x20 Radiation
 
