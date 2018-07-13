@@ -1,4 +1,7 @@
 Weapon Assembler -
+
+Revolver - x20 Iron, x10 Leather, x5 String
+
 PR2 - x20 Carbon Fiber, x1 Battery, x1 Redstone Micro Chip, x1 Flash Drive, x20 Reinforced Iron
 
 PR-4 - x1 PR2, x20 Carbon Fiber, x1 Redstone Micro Chip
